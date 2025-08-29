@@ -1,0 +1,4 @@
+.venv/
+
+# Local env / secrets (repo contains multi_tool_agent/.env)
+multi_tool_agent/.env
